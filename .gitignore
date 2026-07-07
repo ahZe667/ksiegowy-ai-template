@@ -1,0 +1,37 @@
+# Sekrety i lokalna konfiguracja
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+config.local/
+
+# Dane źródłowe i prywatne archiwa
+inbox/**
+!inbox/README.md
+dokumenty/**
+!dokumenty/README.md
+ewidencja/**
+!ewidencja/README.md
+raporty/**
+!raporty/README.md
+
+# Profil lokalny
+profil/*.local.md
+profil/*.private.md
+
+# Python
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.cache/
+uv.lock
+
+# System
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp

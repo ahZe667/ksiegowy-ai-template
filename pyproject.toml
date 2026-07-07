@@ -1,0 +1,13 @@
+[project]
+name = "moja-ksiegowosc"
+version = "0.1.0"
+description = "Prywatne repo księgowo-podatkowe prowadzone z agentem AI"
+requires-python = ">=3.10"
+dependencies = ["ksiegowy-ai"]
+
+[tool.uv]
+package = false
+
+# Do czasu publikacji na PyPI (roadmapa v0.2) pakiet instalowany jest z GitHuba:
+[tool.uv.sources]
+ksiegowy-ai = { git = "https://github.com/ahZe667/ksiegowy-ai" }
